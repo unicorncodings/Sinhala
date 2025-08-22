@@ -1,0 +1,5 @@
+{
+  "name": "Singlish to Sinhala Transliteration",
+  "description": "A real-time transliteration tool that converts English phonetic text (Singlish) into Sinhala script as you type using a local transliteration engine.",
+  "requestFramePermissions": []
+}
